@@ -315,6 +315,7 @@ Universities, private centres, and SCOLAR-funded vocational programmes for learn
 <a id="category-pronunciation"></a>
 ## Pronunciation
 
+- **[Cantonese Tones](https://cantonesetones.com/)** — Interactive Jyutping chart covering six Cantonese tones and three checked tones, with audio examples, tone-pair drills, a listening quiz and a printable one-page A4 PDF.
 - **[Forvo](https://forvo.com/languages/yue/)** — User-contributed pronunciations for Cantonese words.
 - **[Jyutping chart](https://baggiowonghk.github.io/jyutping-chart)** — Complete Jyutping chart with Chinese word examples, English definitions and recordings.
 - **[Jyutping.org](https://jyutping.org/en/)** — Reference site for Jyutping romanization.
