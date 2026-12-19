@@ -572,6 +572,19 @@
     "features": []
   },
   {
+    "id": "cantonesetones",
+    "name": "Cantonese Tones",
+    "category": "Pronunciation",
+    "description": "Interactive Jyutping chart covering six Cantonese tones and three checked tones, with audio examples, tone-pair drills, a listening quiz and a printable one-page A4 PDF.",
+    "url": "https://cantonesetones.com/",
+    "levels": ["Beginner", "Intermediate"],
+    "tags": ["jyutping", "pronunciation", "audio", "listening", "pdf"],
+    "related_ids": [],
+    "cost": "Free",
+    "platforms": ["Web"],
+    "features": ["Jyutping", "Audio"]
+  },
+  {
     "id": "youtube-5-minute-cantonese",
     "name": "5 minute Cantonese",
     "category": "VideoChannel",
