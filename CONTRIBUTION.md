@@ -76,7 +76,7 @@ Each resource entry follows this schema:
   "id": "unique-kebab-case-id",
   "name": "Display Name",
   "category": "App",
-  "description": "One or two sentences describing the resource in plain English.",
+  "description": "Short plain-English summary of the resource.",
   "url": "https://example.com/",
   "levels": ["Beginner", "Intermediate"],
   "tags": ["relevant", "tags"],
@@ -94,7 +94,8 @@ Each resource entry follows this schema:
 | `id` | Yes | Unique, stable, kebab-case. Never change once a resource is live (it's used as the Discussion ID key). |
 | `name` | Yes | Official name of the resource. |
 | `category` | Yes | Must be one of the valid `Category` values in `types/index.ts`. |
-| `description` | Yes | Clear English description. |
+| `description` | Yes | Short, clear English summary shown on resource cards, used in search, and printed in the README list. Aim for 90 characters or fewer (94 maximum). |
+| `long_description` | No | Optional extra plain-text description (no Markdown) for a future app feature. It is not shown on the site or used in search yet, and it is never printed in the README list, which uses `description` only. Omit the key when empty, and only include details you can support. |
 | `url` | Yes | The canonical URL. |
 | `levels` | Yes | Array of `Beginner`, `Intermediate`, `Advanced`, `All Levels`. |
 | `tags` | Yes | Free-form labels used for search and filtering. |

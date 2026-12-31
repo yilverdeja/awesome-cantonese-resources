@@ -6,7 +6,7 @@
  * - Resources within a category: sorted by `name` (locale en), case-insensitive.
  * - Each resource line: **[name](url)** — description (full `description` as one line; newlines collapsed to spaces).
  *   - If `data/ratings.json` exists and contains the resource id, append ` (score: N)`.
- * - Do not print levels, platforms, tags, features, cost, or related_ids on each list line (see README schema section).
+ * - Do not print long_description, levels, platforms, tags, features, cost, or related_ids on each list line (see README schema section).
  */
 import { readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";

@@ -58,6 +58,8 @@ export interface Resource {
   name: string;
   category: Category;
   description: string;
+  /** Optional extra plain-text copy for the app; not used in the README list. Omit when empty. */
+  long_description?: string;
   url: string;
   levels: Level[];
   tags: string[];

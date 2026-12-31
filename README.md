@@ -12,12 +12,12 @@ This is an [awesome-style](https://github.com/sindresorhus/awesome) index: each 
 
 ## README versus web app
 
-- **This README** is the quick, link-first catalog: curated **collections** (starter paths and topical lists) plus the **full list grouped by category**. Each item shows its **name**, **URL**, and **full description** from the dataset (we do not repeat every metadata field on every line).
+- **This README** is the quick, link-first catalog: curated **collections** (starter paths and topical lists) plus the **full list grouped by category**. Each item shows its **name**, **URL**, and the complete text of its **short `description`** from the dataset (we do not repeat every metadata field on every line, and the optional `long_description` is left out).
 - **Web app** (same data): a friendlier way to browse and filter for people who do not want to scroll a large Markdown file. **A public URL will be added here once hosting is decided.**
 
 ## Resources and collections
 
-- **Resources** are individual entries in [`data/resources.json`](data/resources.json): one link, one description, plus structured fields used by the site and tooling (level, platforms, tags, and so on).
+- **Resources** are individual entries in [`data/resources.json`](data/resources.json): one link, one short description (plus an optional longer one), and structured fields used by the site and tooling (level, platforms, tags, and so on).
 - **Collections** live in [`data/collections.json`](data/collections.json). They group resources by theme or learning path.
   - **`starter_kit`**: a small, ordered path (e.g. beginner pronunciation → dictionary → input).
   - **`curated_list`**: a topical bundle (e.g. in-person courses in Hong Kong).
@@ -424,7 +424,8 @@ Each **resource** in `data/resources.json` may include:
 | `id` | Stable identifier used in code and in `collections.json`. |
 | `name` | Display name. |
 | `category` | One of the category labels used for README sections (see generated headings). |
-| `description` | Short English summary; also shown in the README list. |
+| `description` | Required short English summary shown on resource cards, used in search, and printed in the README list. Aim for 90 characters or fewer (94 maximum). |
+| `long_description` | Optional extra plain-text description for a future app feature. Never shown in the README list. Omit the key when empty. |
 | `url` | Primary link for the resource. |
 | `levels` | Rough difficulty: `Beginner`, `Intermediate`, `Advanced`, or `All Levels`. |
 | `platforms` | Where it runs or is consumed (`Web`, `YouTube`, `iOS`, …). |
