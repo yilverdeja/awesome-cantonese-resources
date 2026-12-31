@@ -767,32 +767,6 @@
     "features": []
   },
   {
-    "id": "tv-crayon-shin-chan-yanmo",
-    "name": "Crayon Shin-chan Cantonese (channel)",
-    "category": "TV",
-    "description": "YouTube channel with Cantonese-dubbed Crayon Shin-chan content.",
-    "url": "https://www.youtube.com/@yanmo7953/videos",
-    "levels": ["Intermediate", "Advanced"],
-    "tags": ["animation", "dub"],
-    "related_ids": [],
-    "cost": "Free",
-    "platforms": ["YouTube"],
-    "features": []
-  },
-  {
-    "id": "tv-crayon-shin-chan-playlist-kahyao",
-    "name": "Crayon Shin-chan Cantonese (playlist)",
-    "category": "TV",
-    "description": "Alternate YouTube playlist for Cantonese Shin-chan.",
-    "url": "https://www.youtube.com/watch?v=20XEZdNudbs&list=PLmpxExHJXorfex3w5r5TgKw5JeISdxPBe&ab_channel=Kahyao27",
-    "levels": ["Intermediate", "Advanced"],
-    "tags": ["animation", "dub"],
-    "related_ids": [],
-    "cost": "Free",
-    "platforms": ["YouTube"],
-    "features": []
-  },
-  {
     "id": "tv-doraemon-cantonese-playlist",
     "name": "Doraemon Cantonese dub (playlist)",
     "category": "TV",
@@ -1751,19 +1725,6 @@
     "tags": ["music", "tumblr"],
     "related_ids": [],
     "cost": null,
-    "platforms": ["Web"],
-    "features": []
-  },
-  {
-    "id": "streaming-jujiso",
-    "name": "Jujiso — Cantonese-dubbed shows search",
-    "category": "TV",
-    "description": "Streaming index/search for Yue/Cantonese-dubbed anime and shows.",
-    "url": "https://www.ep234.com/vsearch/-------------.html?wd=%E7%B2%A4%E8%AF%AD",
-    "levels": ["Intermediate", "Advanced"],
-    "tags": ["streaming", "dub", "anime"],
-    "related_ids": [],
-    "cost": "Unknown",
     "platforms": ["Web"],
     "features": []
   },

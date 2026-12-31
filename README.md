@@ -251,10 +251,7 @@ Universities, private centres, and SCOLAR-funded vocational programmes for learn
 ## TV
 
 - **[Cantonese dubs (Google Drive folder)](https://drive.google.com/drive/folders/1XQda3XOcTjlOiAdJeW7HQCxgndz3Bifz)** — Community drive of Cantonese-dubbed media.
-- **[Crayon Shin-chan Cantonese (channel)](https://www.youtube.com/@yanmo7953/videos)** — YouTube channel with Cantonese-dubbed Crayon Shin-chan content.
-- **[Crayon Shin-chan Cantonese (playlist)](https://www.youtube.com/watch?v=20XEZdNudbs&list=PLmpxExHJXorfex3w5r5TgKw5JeISdxPBe&ab_channel=Kahyao27)** — Alternate YouTube playlist for Cantonese Shin-chan.
 - **[Doraemon Cantonese dub (playlist)](https://www.youtube.com/watch?v=Z3mXsz3N18w&list=PL3y5IKECMIjsMNng1eTCLdV_5g00UD7o6&ab_channel=90'sFile)** — YouTube playlist of Doraemon in Cantonese.
-- **[Jujiso — Cantonese-dubbed shows search](https://www.ep234.com/vsearch/-------------.html?wd=%E7%B2%A4%E8%AF%AD)** — Streaming index/search for Yue/Cantonese-dubbed anime and shows.
 - **[McDull Cantonese (playlist)](https://www.youtube.com/watch?v=6it8pfzp880&list=PLTpONarNIXVTLlEuOhw4m6saf7p0e2gaN&ab_channel=%E9%BA%A5%E5%85%9CMcdull)** — YouTube playlist of McDull in Cantonese.
 - **[Old Master Q Cantonese (playlist)](https://www.youtube.com/watch?v=eLZVPPKIRIE&list=PLYsj2iXn4sBzGfvuM5yse-ZmDKBk0xmUh&ab_channel=STORYSTORY)** — YouTube playlist of Old Master Q in Cantonese.
 - **[Peppa Pig Cantonese (playlist)](https://www.youtube.com/watch?v=A-iaNqQNt-Y&list=PLakSiSnj_sRh0XBQ9OOjTfCnGC-7H3Zo9&index=1&ab_channel=MRJM)** — YouTube playlist of Peppa Pig dubbed in Cantonese.
