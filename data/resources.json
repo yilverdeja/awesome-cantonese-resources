@@ -2728,5 +2728,19 @@
     "cost": "Freemium",
     "platforms": ["Web"],
     "features": ["Jyutping", "Audio", "Conversation", "AI"]
+  },
+  {
+    "id": "yumcha-learn-cantonese",
+    "name": "YumCha: Learn Cantonese",
+    "category": "App",
+    "description": "Cantonese-first course app with Hong Kong audio, tone feedback, flashcards, and an AI tutor.",
+    "long_description": "YumCha is a Cantonese-first course app for beginners and lower-intermediate learners, built around the Cantonese spoken in Hong Kong rather than Mandarin with Cantonese added on. Lessons use native Hong Kong audio and tone feedback, and learners can switch between Jyutping and Yale romanisation. Practice includes spaced-repetition flashcards and an AI tutor. The website also offers a free online course and dictionary. The app is free to start, with optional Premium.",
+    "url": "https://www.yumcha.fun/",
+    "levels": ["Beginner", "Intermediate"],
+    "tags": ["learning", "course", "hk", "jyutping", "yale", "tones", "vocabulary"],
+    "related_ids": [],
+    "cost": "Freemium",
+    "platforms": ["Web", "iOS", "Android"],
+    "features": ["Jyutping", "Yale", "Audio", "Tone feedback", "Flashcards", "AI"]
   }
 ]

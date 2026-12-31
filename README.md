@@ -161,6 +161,7 @@ Universities, private centres, and SCOLAR-funded vocational programmes for learn
 - **[LingQ Cantonese](https://www.lingq.com/en/learn-cantonese-online/)** — Reading- and listening-based Cantonese course on LingQ.
 - **[Miteiru](https://miteiru.hocky.id/)** — An open-source video player for learning Cantonese.
 - **[TalkDimSum](https://technicat.itch.io/talkdimsum)** — Dim sum–focused Cantonese food and phrase helper.
+- **[YumCha: Learn Cantonese](https://www.yumcha.fun/)** — Cantonese-first course app with Hong Kong audio, tone feedback, flashcards, and an AI tutor.
 
 <a id="category-browserextension"></a>
 ## Browser Extension
